@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ama-tires-and-wheels.vercel.app/sitemap.xml
